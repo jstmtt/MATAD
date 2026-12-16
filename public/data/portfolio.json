@@ -1,23 +1,23 @@
 {
   "summary": {
-    "totalValue": 51.44,
-    "mattValue": 51.44,
+    "totalValue": 50.57,
+    "mattValue": 50.57,
     "addiValue": 0,
     "manualValue": 0,
     "cashBalance": 0,
-    "dailyChange": 0.2572,
+    "dailyChange": 0.25285,
     "dailyChangePercent": 0.5,
-    "lastUpdated": "2026-12-15T09:55:53.630Z"
+    "lastUpdated": "2026-12-16T05:49:05.035Z"
   },
   "positions": [
     {
       "symbol": "COKE",
       "name": "COCA-COLA CONSOLIDATED INC",
       "quantity": 0.2439,
-      "avgPrice": 210.89,
-      "currentPrice": 210.89,
-      "marketValue": 51.44,
-      "profitLoss": 0.003928999999999405,
+      "avgPrice": 207.33,
+      "currentPrice": 207.33,
+      "marketValue": 50.57,
+      "profitLoss": 0.002212999999997578,
       "owner": "Matt",
       "broker": "Interactive Brokers"
     }
@@ -1127,14 +1127,16 @@
       "Matt": 51.44,
       "Addi": 0,
       "Total": 51.44
+    },
+    {
+      "date": "2026-12-16",
+      "Matt": 51.44,
+      "Addi": 0,
+      "Total": 51.44
     }
   ],
   "historicalPrices": {
     "COKE": [
-      {
-        "date": "2026-06-15",
-        "close": 185.42999267578125
-      },
       {
         "date": "2026-06-16",
         "close": 186.16000366210938
@@ -1641,10 +1643,6 @@
       }
     ],
     "USDSEK=X": [
-      {
-        "date": "2026-06-14",
-        "close": 9.384420394897461
-      },
       {
         "date": "2026-06-15",
         "close": 9.396869659423828
@@ -2167,14 +2165,14 @@
       },
       {
         "date": "2026-12-15",
-        "close": 10.55663013458252
+        "close": 10.536140441894531
+      },
+      {
+        "date": "2026-12-16",
+        "close": 10.559069633483887
       }
     ],
     "USDEUR=X": [
-      {
-        "date": "2026-06-14",
-        "close": 0.861840009689331
-      },
       {
         "date": "2026-06-15",
         "close": 0.862500011920929
@@ -2697,14 +2695,14 @@
       },
       {
         "date": "2026-12-15",
+        "close": 0.9308199882507324
+      },
+      {
+        "date": "2026-12-16",
         "close": 0.930899977684021
       }
     ],
     "USDGBP=X": [
-      {
-        "date": "2026-06-14",
-        "close": 0.7435100078582764
-      },
       {
         "date": "2026-06-15",
         "close": 0.7453789710998535
@@ -3227,7 +3225,11 @@
       },
       {
         "date": "2026-12-15",
-        "close": 0.7789300084114075
+        "close": 0.7782999873161316
+      },
+      {
+        "date": "2026-12-16",
+        "close": 0.7802600264549255
       }
     ]
   }
