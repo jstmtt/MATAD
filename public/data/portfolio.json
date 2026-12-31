@@ -1,13 +1,13 @@
 {
   "summary": {
-    "totalValue": 100958.95050048828,
-    "mattValue": 49562.57568359375,
-    "addiValue": 51396.37481689453,
+    "totalValue": 100897.45147705078,
+    "mattValue": 49528.751220703125,
+    "addiValue": 51368.700256347656,
     "manualValue": 0,
     "cashBalance": 6500,
-    "dailyChange": 1211.5074060058594,
+    "dailyChange": 1210.7694177246094,
     "dailyChangePercent": 1.2,
-    "lastUpdated": "2026-12-31T05:53:57.800Z"
+    "lastUpdated": "2026-12-31T19:43:07.686Z"
   },
   "positions": [
     {
@@ -37,9 +37,9 @@
       "name": "Vanguard S&P 500 UCITS ETF",
       "quantity": 110,
       "avgPrice": 68.8,
-      "currentPrice": 109.88749694824219,
-      "marketValue": 12087.62466430664,
-      "profitLoss": 4519.624664306641,
+      "currentPrice": 109.58000183105469,
+      "marketValue": 12053.800201416016,
+      "profitLoss": 4485.800201416016,
       "owner": "Matt",
       "broker": "Interactive Brokers"
     },
@@ -70,9 +70,9 @@
       "name": "Vanguard S&P 500 UCITS ETF",
       "quantity": 90,
       "avgPrice": 70.2,
-      "currentPrice": 109.88749694824219,
-      "marketValue": 9889.874725341797,
-      "profitLoss": 3571.8747253417964,
+      "currentPrice": 109.58000183105469,
+      "marketValue": 9862.200164794922,
+      "profitLoss": 3544.2001647949214,
       "owner": "Addi",
       "broker": "Trading 212"
     }
@@ -1266,15 +1266,15 @@
     },
     {
       "date": "2026-12-30",
-      "Matt": 49562.58,
-      "Addi": 51396.37,
-      "Total": 100958.95
+      "Matt": 49528.75,
+      "Addi": 51368.7,
+      "Total": 100897.45
     },
     {
       "date": "2026-12-31",
-      "Matt": 49562.58,
-      "Addi": 51396.37,
-      "Total": 100958.95
+      "Matt": 49528.75,
+      "Addi": 51368.7,
+      "Total": 100897.45
     }
   ],
   "historicalPrices": {
@@ -3778,6 +3778,10 @@
       {
         "date": "2026-12-29",
         "close": 109.88749694824219
+      },
+      {
+        "date": "2026-12-30",
+        "close": 109.58000183105469
       }
     ],
     "BTC-USD": [
@@ -4498,8 +4502,12 @@
         "close": 48033.078125
       },
       {
+        "date": "2026-12-30",
+        "close": 49938.203125
+      },
+      {
         "date": "2026-12-31",
-        "close": 51251.5
+        "close": 49292.05859375
       }
     ],
     "ETH-USD": [
@@ -5220,8 +5228,12 @@
         "close": 1536.2314453125
       },
       {
+        "date": "2026-12-30",
+        "close": 1594.556884765625
+      },
+      {
         "date": "2026-12-31",
-        "close": 1649.800048828125
+        "close": 1586.6199951171875
       }
     ]
   }
